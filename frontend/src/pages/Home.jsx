@@ -60,6 +60,8 @@ export default function Home() {
           <option value="Macbook">Macbook</option>
           <option value="Laptop">Laptop</option>
           <option value="Tablet">Tablet</option>
+          <option value="Mobile">Mobile</option>
+          <option value="Smartwatch">Smartwatch</option>
         </select>
       </div>
 
