@@ -7,9 +7,13 @@ import {
     getCart
 } from "../controllers/cartController.js";
 
-console.log("cart routes loaded");
+// Import authentication middleware
+import { protect } from "../middleware/authMiddleware.js";
 
 const router = express.Router();
+
+// Protect all cart routes
+router.use(protect);
 
 // Add item
 router.post("/add", addToCart);
